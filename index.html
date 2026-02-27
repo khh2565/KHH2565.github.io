@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>悦己美容SPA - 遇见更好的自己</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", 微软雅黑, sans-serif;
+        }
+
+        /* 页面主体样式 */
+        body {
+            background-color: #f9f5f0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 头部banner样式 */
+        .banner {
+            background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), 
+                        url("https://img.zcool.cn/community/016f8358f58c6da80120901844c5708.jpg@1280w_1l_2o_100sh.jpg") center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .banner h1 {
+            font-size: 42px;
+            color: #d88a9b;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+        }
+
+        /* 核心内容容器 */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        /* 服务介绍板块 */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .service-card {
+            flex: 1;
+            min-width: 280px;
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(216, 138, 155, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            color: #d88a9b;
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f0e6e9;
+            padding-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .service-card .price {
+            color: #d88a9b;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* 优惠活动板块 */
+        .promotion {
+            background: #d88a9b;
+            color: white;
+            border-radius: 10px;
+            padding: 40px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .promotion h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .promotion p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #d88a9b;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #f9f5f0;
+        }
+
+        /* 联系方式板块 */
+        .contact {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(216, 138, 155, 0.1);
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #d88a9b;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            font-size: 16px;
+            color: #666;
+            margin: 10px 0;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .banner h1 {
+                font-size: 32px;
+            }
+            .banner {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部Banner -->
+    <div class="banner">
+        <div>
+            <h1>悦己美容SPA</h1>
+            <p>专注肌肤护理 · 打造专属美丽 | 用专业的技术，让你遇见更精致的自己</p>
+        </div>
+    </div>
+
+    <!-- 核心内容 -->
+    <div class="container">
+        <!-- 店铺介绍 -->
+        <div class="intro">
+            <h2 style="color: #d88a9b; font-size: 28px; text-align: center; margin-bottom: 20px;">关于我们</h2>
+            <p style="text-align: center; font-size: 16px; color: #666; max-width: 900px; margin: 0 auto;">
+                悦己美容SPA创立于2018年，是一家集皮肤管理、美体塑形、美甲美睫为一体的高端美容机构。我们拥有资深的美容师团队、进口的美容仪器和天然有机的护肤产品，
+                始终坚持“以客户为中心，以效果为导向”的服务理念，为每一位顾客量身定制专属的美丽方案。
+            </p>
+        </div>
+
+        <!-- 服务项目 -->
+        <div class="services">
+            <div class="service-card">
+                <h3>深层补水焕肤</h3>
+                <p>采用小分子玻尿酸精华，结合超声波导入技术，深层补充肌肤水分，改善干燥、暗沉，让肌肤水润透亮。</p>
+                <p class="price">体验价：¥198 / 次</p>
+            </div>
+            <div class="service-card">
+                <h3>轻奢肩颈SPA</h3>
+                <p>专业手法结合草本精油，舒缓肩颈肌肉紧张，促进血液循环，缓解久坐带来的肩颈酸痛，放松身心。</p>
+                <p class="price">体验价：¥268 / 次</p>
+            </div>
+            <div class="service-card">
+                <h3>美甲美睫定制</h3>
+                <p>精选环保甲油胶和高品质睫毛，根据你的五官、风格定制专属款式，持久自然，打造精致细节美。</p>
+                <p class="price">美甲：¥128起 / 美睫：¥188起</p>
+            </div>
+        </div>
+
+        <!-- 优惠活动 -->
+        <div class="promotion">
+            <h2>限时宠粉福利</h2>
+            <p>新客到店即享8折优惠 | 充值1000元送300元 | 闺蜜同行一人免单（限指定项目）</p>
+            <a href="#contact" class="btn">立即预约</a>
+        </div>
+
+        <!-- 联系方式 -->
+        <div class="contact" id="contact">
+            <h2>联系我们</h2>
+            <p>📍 地址：河北省邢台市襄都区88颜皮肤管理</p>
+            <p>📞 电话：18694281610</p>
+            <p>⏰ 营业时间：9:00 - 21:00（全年无休）</p>
+        </div>
+    </div>
+</body>
+</html>
